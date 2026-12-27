@@ -1,6 +1,6 @@
 # AGENTS.md — Delta do Projeto (`TCE-GO-2027`)
 
-> **Hub Central:** `C:\Users\thiag\agent-hub` (regras globais, skill `markdown-pdf-pipeline`, workflow `workflows/rag-audit-loop.md` e regras `python-fastapi.md`).
+> **Hub Central:** `C:\workspace\agent-hub` (regras globais, skill `markdown-pdf-pipeline`, workflow `workflows/rag-audit-loop.md` e regras `python-fastapi.md`).
 
 ## Pastas e Arquivos Ignorados (Obrigatório)
 - **NÃO ler, listar, modificar, processar ou incluir** em buscas, análises ou comandos as pastas arquivadas:
