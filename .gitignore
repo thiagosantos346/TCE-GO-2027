@@ -10,3 +10,12 @@ scratch/
 
 # Documentos brutos de referência
 raw_docs/
+
+# Livros maiores que o limite recomendado pelo GitHub
+/books/A arte do Gerenciamento de Projetos completo.pdf
+/books/Algoritmos - Teoria e Prática by Thomas H. Cormen,  Charles E. Leiserson,  Ronald R. Rivest, Clifford Stein (z-lib.org).pdf
+/books/Business Intelligence, Analytics, and Data Science A Managerial Perspective by Ramesh Sharda, Dursun Delen, Efraim Turban (z-lib.org).pdf
+/books/Código Limpo Habilidades Práticas do Agile Software by Robert C. Martin Leandro Chu (z-lib.org).pdf
+/books/Matemática Contato Vol. 1 (2016) - Editora FTD.pdf
+/books/Matemática Contato Vol. 2 (2016) - Editora FTD.pdf
+/books/Princípios de sistemas de informação by Ralph Stair, George Reynolds (z-lib.org).pdf
